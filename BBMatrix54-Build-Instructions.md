@@ -16,6 +16,7 @@ Instructions for building the BBMatrix54 circuit are available here: [BBMatrix54
 # Parts Needed
 
 |Item |Quantity |
+| --- | --- |
 |[Arduino Nano V3.0 pre-soldered 3pcs](https://www.amazon.com/LAFVIN-Board-ATmega328P-Micro-Controller-Arduino/dp/B07G99NNXL/) |1 |
 |[Solderless breadboard 400 pts 6pcs](https://www.amazon.com/FICBOX-points-Solderless-Breadboard-Pack/dp/B01NARN7SM/) |1 |
 |[LED 5mm ultra-bright green 100pcs](https://www.amazon.com/gp/product/B01GE4WGTS/) |20 |
@@ -30,6 +31,7 @@ Instructions for building the BBMatrix54 circuit are available here: [BBMatrix54
 
 # Tools Needed
 
-|Item |Quantity |
-|Needle nose pliers |1 |
-|Wire stripper |1 |
+|Tool |
+| --- |
+|Needle nose pliers |
+|Wire stripper |
