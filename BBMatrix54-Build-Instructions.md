@@ -1,8 +1,8 @@
-BUILD INSTRUCTIONS
+# Build Instructions
 
 Instructions for building the BBMatrix54 circuit are available here: [BBMatrix54 Build Instructions](http://bit.ly/2JhGEmI). 
 
-PARTS NEEDED
+# Parts Needed
 
 |[Arduino Nano V3.0 pre-soldered 3pcs](https://www.amazon.com/LAFVIN-Board-ATmega328P-Micro-Controller-Arduino/dp/B07G99NNXL/) |1 |
 |[Solderless breadboard 400 pts 6pcs](https://www.amazon.com/FICBOX-points-Solderless-Breadboard-Pack/dp/B01NARN7SM/) |1 |
@@ -16,7 +16,7 @@ PARTS NEEDED
 |[Jumper wire pack 3M 0.3" 200pcs](https://www.digikey.com/product-detail/en/3m/923345-03-C/923345-03-ND/12169) (optional) |10 |
 |[Jumper wire pack 3M 0.7" 150pcs](https://www.digikey.com/product-detail/en/3m/923345-07-C/923345-07-ND/12204) (optional) |5 |
 
-TOOLS NEEDED
+# Tools Needed
 
 |Needle nose pliers |
 |Wire stripper |
