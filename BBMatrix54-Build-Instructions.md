@@ -13,7 +13,7 @@ Instructions for building the BBMatrix54 circuit are available here: [BBMatrix54
 |[10k ohm resistors 1/4 W 1% 100 pcs](https://www.amazon.com/Projects-100EP11410K0-10k-Resistors-Pack/dp/B07C93JL54/) |2 |
 |[Momentary tactile push buttons 100pcs](https://www.amazon.com/GZFY-6x6x4-5mm-Momentary-Tactile-Button/dp/B01N6GU7TA/) |2 |
 |[Mini USB cable](https://www.amazon.com/Antrader-1-Feet-Cable-Mini-B-Length/dp/B07DYFN1ZQ/) |1 |
-|[Solid core hookup wire](https://www.amazon.com/Houseables-Electrical-Electric-Assortment-Electronic/dp/B07CZT26DM/) |1 |
+|[Solid core hookup wire](https://www.amazon.com/Houseables-Electrical-Electric-Assortment-Electronic/dp/B07CZT26DM/) |1 ft |
 |[Jumper wire pack 3M 0.4" 200pcs](https://www.digikey.com/product-detail/en/3m/923345-04-C/923345-04-ND/12170) (optional) |10 |
 |[Jumper wire pack 3M 0.3" 200pcs](https://www.digikey.com/product-detail/en/3m/923345-03-C/923345-03-ND/12169) (optional) |10 |
 |[Jumper wire pack 3M 0.7" 150pcs](https://www.digikey.com/product-detail/en/3m/923345-07-C/923345-07-ND/12204) (optional) |5 |
