@@ -3,7 +3,7 @@
 * Matrix rows are disabled by driving the corresponding D9, D8, A4, A3 outputs to HIGH
 * Although not optimal, all the LEDs on one row share the same 220Ω resistor
 * Button 1 has 10kΩ pull-down resistor and reads HIGH when pressed
-* Button 2 has 10kΩ pull-up resistor and reads LOW when pressed
+* Button 2 uses internal 20kΩ pull-up resistor and reads LOW when pressed
 
 # Software Design
 * Program code does not need to drive the individual LEDs. The `Display` object class creates a pixel buffer and sets up an interrupt handler routine to drive the LEDs
