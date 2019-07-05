@@ -1,7 +1,7 @@
 # Hardware Design
 * Matrix LEDs are driven one row at a time, with outputs D6, D5, D4, D3, D2 driving each column of LEDs
 * Matrix rows are disabled by driving the corresponding D9, D8, A4, A3 outputs to HIGH
-* Although not optimal, all the LEDs one one row share the same 220Ω resistor
+* Although not optimal, all the LEDs on one row share the same 220Ω resistor
 * Button 1 has 10kΩ pull-down resistor and reads HIGH when pressed
 * Button 2 has 10kΩ pull-up resistor and reads LOW when pressed
 
